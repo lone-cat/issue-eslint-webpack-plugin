@@ -1,0 +1,5 @@
+#!/bin/bash
+
+. ./env
+
+docker compose -p issue -f ./docker/docker-compose.yml up

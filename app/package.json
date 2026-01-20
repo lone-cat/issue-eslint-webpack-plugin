@@ -1,0 +1,51 @@
+{
+  "name": "issue-eslint-webpack-plugin",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/index.tsx",
+  "scripts": {
+    "serve": "webpack serve --node-env=development",
+    "lint": "eslint"
+  },
+  "author": "Alex Melentev",
+  "private": true,
+  "dependencies": {
+    "@types/dom-serial": "^1.0.6",
+    "@types/node": "^25.0.6",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.1",
+    "@types/webpack-env": "^1.18.8",
+    "html-loader": "^5.1.0",
+    "html-webpack-plugin": "^5.6.3",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "ts-loader": "^9.5.2",
+    "typescript": "^5.8.2",
+    "webpack": "^5.98.0",
+    "webpack-cli": "^6.0.1",
+    "webpack-dev-server": "^5.2.2",
+    "@eslint/compat": "^2.0.1",
+    "@eslint/eslintrc": "^3.3.3",
+    "@eslint/js": "^9.39.2",
+    "eslint": "^9.39.2",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "eslint-webpack-plugin": "5.0.2",
+    "globals": "^17.0.0",
+    "ts-node": "^10.9.2",
+    "typescript-eslint": "^8.52.0"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}

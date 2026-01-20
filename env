@@ -1,0 +1,4 @@
+#!/bin/bash
+
+export CURRENTUID=$(id -u)
+export CURRENTGID=$(id -g)

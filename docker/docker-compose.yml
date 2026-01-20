@@ -1,0 +1,41 @@
+
+x-config:
+  user:
+    UID: &uid ${CURRENTUID:?CURRENTUID not set}
+    GID: &gid ${CURRENTGID:?CURRENTGID not set}
+  volumes:
+    front:
+      - &front
+        type: bind
+        source: ../app
+        target: &working_dir_front /app
+
+
+services:
+  front:
+    container_name: front
+    build:
+      context: ../.
+      dockerfile: ./docker/Dockerfile
+      args:
+        UID: *uid
+        GID: *gid
+      target: dev
+    restart: unless-stopped
+    expose:
+      - 80
+    ports:
+      - "80:80"
+    environment:
+      APP_ENV: dev
+    volumes:
+      - *front
+    working_dir: *working_dir_front
+    stop_signal: SIGKILL
+    stop_grace_period: 1s
+    command:
+      - 'bash'
+      - '-c'
+      - 'npm run serve'
+
+

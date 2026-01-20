@@ -1,0 +1,7 @@
+#!/bin/bash
+
+. ./env
+
+docker compose -p issue -f ./docker/docker-compose.yml build
+
+docker compose -p issue -f ./docker/docker-compose.yml run --rm front npm ci
